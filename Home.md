@@ -1,4 +1,4 @@
-Welcome to the data-mobilization wiki!
+Welcome to the Suggest a dataset tool wiki!
 
 Here you can find instructions for:
 
