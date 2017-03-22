@@ -4,6 +4,10 @@
 
 This page captures high priority targets for content mobilization into GBIF. It can be used to help volunteer publishers identify what dataset(s) are the most important to work on.
 
+The highest priority target will be one that is available to publish (in the right format, license, etc), fills many data gaps (data not in GBIF already), and fulfills many data needs (on researchers and policy makers wish lists).   
+
+![Data Prioritisation Space](https://github.com/gbif/data-mobilization/blob/master/DataPrioritisationSpace.jpg)
+
 ## Natural History Collections
 
 Primarily based on the recommendations captured in the 2016 GBIF task-group report entitled [Accelerating the discovery of biocollections data](http://www.gbif.org/resource/83022), the following collections have been identified as high-priority targets for content mobilization into GBIF:
