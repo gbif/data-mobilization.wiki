@@ -15,4 +15,8 @@ This set of instructions is for Node managers, Node staff, dataset mobilizers, o
 
 And that's it!
 
-Node Managers are more than welcome to invite additional collaborators to participate by contacting kbraak and smasinde. 
+Node Managers are more than welcome to invite additional collaborators to participate by contacting kbraak and smasinde.
+
+## How to prioritize
+The data mobilization targets (issues) are reviewed and given color coded labels such as country, region, gap-gbif (gap in GBIF data), need-ias (need on invasive alien species), and so on. The labels can be sorted by filtering in order to narrow down on datasets of one's interest. However priorities can vary at the institutional, national, regional or global level. A compromise in setting your priorities is to select target datasets that can best simultaneously serve the many competing interests. 
+ 
