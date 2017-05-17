@@ -21,7 +21,7 @@ The highest priority target will be one that is available to publish (in the rig
 ## Gaps
 ### By record density 
 
-The following map of the world illustrates the density of occurrence records by country. Country density is calculated by dividing the number of occurrence records in GBIF about that country, by the total area of land surface of that country according to the World Bank's figures. Countries with a low record density highlight clear data gaps and a strong incentive for mobilizing more records about that country.
+The following map of the world illustrates the density of occurrence records by country. Country density is calculated by dividing the number of occurrence records in GBIF about that country, by the total area of land surface of that country according to the [World Bank's figures](http://wdi.worldbank.org/table/3.1). Countries with a low record density highlight clear data gaps and a strong incentive for mobilizing more records about that country.
 
 ![Density Map May 2017](https://github.com/gbif/data-mobilization/blob/master/densityMapMay17.png)
 
