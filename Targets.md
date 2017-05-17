@@ -15,7 +15,7 @@ The following map of the world illustrates the density of occurrence records by 
 
 ![Density Map May 2017](https://github.com/gbif/data-mobilization/blob/master/densityMapMay17.png)
 
-## For Natural History Collections
+### For Natural History Collections
 
 Primarily based on the recommendations captured in the 2016 GBIF task-group report entitled [Accelerating the discovery of biocollections data](http://www.gbif.org/resource/83022), the following collections have been identified as high-priority 'gaps' targets for content mobilization into GBIF:
 
@@ -25,7 +25,7 @@ Primarily based on the recommendations captured in the 2016 GBIF task-group repo
 * Large museums and herbaria not yet sharing data especially in Asia (**GAP**)
 
 ## Needs
-## For Natural History Collections
+### For Natural History Collections
 Primarily based on the recommendations captured in the 2016 GBIF task-group report entitled [Accelerating the discovery of biocollections data](http://www.gbif.org/resource/83022), the following collections have been identified as high-priority 'needs' targets for content mobilization into GBIF:
 
 * Collections that can answer urgent topical questions, e.g., pollinators, disease vectors and hosts, invasive species (**NEED**)
