@@ -29,10 +29,9 @@ The following map of the world illustrates the density of occurrence records by 
 
 Primarily based on the recommendations captured in the 2016 GBIF task-group report entitled [Accelerating the discovery of biocollections data](http://www.gbif.org/resource/83022), the following collections have been identified as high-priority 'gaps' targets for content mobilization into GBIF:
 
-* Under represented geographical areas, especially Asia (**GAP**)
-* Under represented taxa, e.g., entomological collections, algae and bryophyte collections, etc (**GAP**)
-* Collections digitised but not yet being shared (**AVAILABILITY**)
-* Large museums and herbaria not yet sharing data especially in Asia (**GAP**)
+* Under represented geographical areas, especially Asia
+* Under represented taxa, e.g., entomological collections, algae and bryophyte collections, etc.
+* Large museums and herbaria not yet sharing data especially in Asia
 
 ## Needs
 ### For Natural History Collections
@@ -45,4 +44,4 @@ Primarily based on the recommendations captured in the 2016 GBIF task-group repo
 
 Primarily based on the recommendations captured in the 2016 GBIF task-group report entitled [Accelerating the discovery of biocollections data](http://www.gbif.org/resource/83022), the following collections have been identified as high-priority 'availability' targets for content mobilization into GBIF:
 
-* Collections digitised but not yet being shared (**AVAILABILITY**)
+* Collections digitised but not yet being shared
