@@ -8,6 +8,11 @@ The highest priority target will be one that is available to publish (in the rig
 
 ![Data Prioritisation Space](https://github.com/gbif/data-mobilization/blob/master/DataPrioritisationSpace.jpg)
 
+## Gaps
+### By record density 
+
+![Density Map May 2017](https://github.com/gbif/data-mobilization/blob/master/densityMapMay17.png)
+
 ## Natural History Collections
 
 Primarily based on the recommendations captured in the 2016 GBIF task-group report entitled [Accelerating the discovery of biocollections data](http://www.gbif.org/resource/83022), the following collections have been identified as high-priority targets for content mobilization into GBIF:
