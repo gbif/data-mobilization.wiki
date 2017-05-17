@@ -3,12 +3,12 @@
 ## Table of Contents
 + [[Introduction|Targets#introduction]]
 + [[Gaps|Targets#gaps]]
-  + [[By Record Density|Targets#gaps]]
-  + [[Natural History Collections|Targets#gaps]]
+  + [[By record density|Targets#gaps]]
+  + [[For natural history collections|Targets#for-natural-history-collections]]
 + [[Needs|Targets#needs]]
-  + [[Natural History Collections|Targets#gaps]]
+  + [[For natural history collections|Targets#for-natural-history-collections]]
 + [[Availability|Targets#availability]]
-  + [[Natural History Collections|Targets#gaps]]
+  + [[For natural history collections|Targets#for-natural-history-collections]]
 
 ## Introduction
 
