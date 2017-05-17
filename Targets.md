@@ -29,3 +29,10 @@ Primarily based on the recommendations captured in the 2016 GBIF task-group repo
 Primarily based on the recommendations captured in the 2016 GBIF task-group report entitled [Accelerating the discovery of biocollections data](http://www.gbif.org/resource/83022), the following collections have been identified as high-priority 'needs' targets for content mobilization into GBIF:
 
 * Collections that can answer urgent topical questions, e.g., pollinators, disease vectors and hosts, invasive species (**NEED**)
+
+## Availability 
+### For Natural History Collections
+
+Primarily based on the recommendations captured in the 2016 GBIF task-group report entitled [Accelerating the discovery of biocollections data](http://www.gbif.org/resource/83022), the following collections have been identified as high-priority 'availability' targets for content mobilization into GBIF:
+
+* Collections digitised but not yet being shared (**AVAILABILITY**)
