@@ -1,5 +1,15 @@
 # High priority targets for content mobilization
 
+## Table of Contents
++ [[Introduction|Targets#introduction]]
++ [[Gaps|Targets#gaps]]
+  + [[By Record Density|Targets#gaps]]
+  + [[Natural History Collections|Targets#gaps]]
++ [[Needs|Targets#needs]]
+  + [[Natural History Collections|Targets#gaps]]
++ [[Availability|Targets#availability]]
+  + [[Natural History Collections|Targets#gaps]]
+
 ## Introduction
 
 This page captures high priority targets for content mobilization into GBIF. It can be used to help volunteer publishers identify what dataset(s) are the most important to work on.
