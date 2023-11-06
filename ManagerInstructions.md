@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This set of instructions is for project managers managing the incoming issues, reviewing them, labeling them, etc.
+This set of instructions is for project managers managing the incoming issues, reviewing them, labeling them, etc. Note that steps 3 and 4 can be picked up at a later point in time, depending on priority and resource constraints.
 
 ## Instructions
 
