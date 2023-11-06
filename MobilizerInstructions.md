@@ -9,7 +9,7 @@ This set of instructions is for Node managers, Node staff, dataset mobilizers, o
 1. Find a mobilization target (issue) that has been captured using the [Suggest a dataset tool](https://demo.gbif.org/tools/suggest-dataset).
 2. Assign the issue to yourself - this means that you are going to lead the work mobilizing this dataset.
 3. If possible contact the data owner to explain your plan. As matter of courtesy make sure they understand that they will be attributed as creators of the published dataset on GBIF.
-4. Lead the mobilization and indicate what stage the mobilization is in using the swim lanes on the [project management page](https://github.com/gbif/data-mobilization/projects/1). Instructions on how to use the swim lanes (mobilization workflow) can be found on the [Projects overview page](https://github.com/gbif/data-mobilization/projects)
+4. Lead the mobilization and indicate what stage the mobilization is in using the swim lanes on the [project management page](https://github.com/gbif/data-mobilization/projects/1). Instructions on how to use the swim lanes (mobilization workflow) can be found on the [Projects overview page](https://github.com/gbif/data-mobilization/projects?type=classic)
 5. As work progresses, you should also keep track of progress by adding comments to this issue. 
 6. Of course when work is completed and the data has been indexed into GBIF.org, the issue can be closed. 
 
